@@ -6,7 +6,6 @@ function App() {
 
   return (
     <div className="App">
-      {/* Navbar */}
       <nav className="navbar">
         <h1 className="logo">MyWebsite</h1>
         <div className={`nav-links ${menuOpen ? "active" : ""}`}>
