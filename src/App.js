@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import IframePage from "./IframePage";
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -56,6 +57,7 @@ function App() {
           </div>
         </div>
       </section>
+      <IframePage />
 
       {/* Footer */}
       <footer className="footer">
